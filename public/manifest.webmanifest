@@ -1,0 +1,31 @@
+{
+  "name": "RefillMap — LPU Campus Water Refill Finder",
+  "short_name": "RefillMap",
+  "description": "Locate drinking water refill points across Lovely Professional University's 57 campus blocks, check reported availability, and report station issues.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#141416",
+  "background_color": "#F7F6F4",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
